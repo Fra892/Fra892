@@ -1,4 +1,2 @@
-# 👋 About Me
-
-I like permutations
+# I like permutations
 
